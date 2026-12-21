@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Tiny Tab Workshop",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "A playful miniature workshop where tiny wind-up mechanics service your tabs, with warm tin-toy colors and clear controls.",
   "author": "MarkAlexI",
   "icons": {
@@ -12,6 +12,7 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "tiny-tab-workshop@markdigital.cc",
+      "strict_min_version": "153.0",
       "data_collection_permissions": {
         "required": ["none"]
       }
@@ -19,7 +20,12 @@
   },
   "theme": {
     "images": {
-      "theme_frame": "images/theme_frame.png"
+      "additional_backgrounds": [
+        "images/workshop-right.png",
+        "images/workshop-center.png",
+        "images/workshop-left.png",
+        "images/workshop-backdrop.png"
+      ]
     },
     "colors": {
       "frame": "#102F33",
@@ -61,6 +67,10 @@
       "ntp_text": "#F2E6C9"
     },
     "properties": {
+      "additional_backgrounds_alignment": ["right top", "center top", "left top", "center top"],
+      "additional_backgrounds_tiling": ["no-repeat", "no-repeat", "no-repeat", "repeat-x"],
+      "additional_backgrounds_size": ["min(33.333333%, 640px) auto", "min(33.333333%, 640px) auto", "min(33.333333%, 640px) auto", "min(33.333333%, 640px) auto"],
+      "backgrounds_area": "top_toolbars",
       "color_scheme": "dark",
       "content_color_scheme": "dark"
     }
